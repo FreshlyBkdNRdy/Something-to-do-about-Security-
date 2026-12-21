@@ -1,4 +1,5 @@
 # Field note: social engineering seen live
+[AI Revised]
 
 **Date:** December 3, 2026, evening (Central Time)
 **Type:** Real-world observation. I heard both ends of the call, and I made the call on what the shop would allow.
