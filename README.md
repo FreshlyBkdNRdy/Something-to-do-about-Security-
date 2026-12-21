@@ -8,7 +8,7 @@
 - Time: 1:09AM
 - Date: 12-21-2026 
 
-### BEHOLD!!!! For these are the tales of the one they call..Marcos! "Marcos *'Practices'* Honnes."
+### BEHOLD!!!! For these are the tales of the one they call, "Marcos *'Practices'* Honnes."
 - **From humble beginnings** *and a treacherous many many,* "**whole ass life**". *Arose a Man no better than you or I. I say "NAY!" No smarter no more clever. Really only thing he's ever had leverage when it came to most. Was the ungodly amount he could put into anyone endeavor. For real.. I swear he could go forever.*
 - *Many may have called it quits, on day 219 of failing to see hoe anything in Python fits. My stubbornness and my pride have carried me thru all of the most hardest day's. A refusal to quit, to lose.. mother fucker was here to stay.*
 
