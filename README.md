@@ -3,8 +3,6 @@
 - **20 self teaching-months later, "Feel more lost than when I started lol"**
 *But at least it's finally reached a state that is good enough for you to read about. Welcome!! To another Adventure of*
 
-==================================================================
-
 # Something-to-do-about-Cyber-Security
 *Handcrafted for you by,* **"Marcos Honnes."**
 - Time: 1:09AM
