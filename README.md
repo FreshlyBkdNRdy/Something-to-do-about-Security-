@@ -2,7 +2,7 @@
 ## The labs, laughs, logs and falls of the one who woke one morning with zero prior experience and said, "i think I'll learn to use computer now"😂️
 ### 20 self teaching-months later, "I'm nowhere close to completing"
 *But at least it's finally reached a state that is good enough for you to read about. Welcome!! To another Adventure of*
-=========================================================================================================================\\
+                  ==================================================================
 
 # Something-to-do-about-Cyber-Security
 *Handcrafted for you by,* **"Marcos Honnes."**
